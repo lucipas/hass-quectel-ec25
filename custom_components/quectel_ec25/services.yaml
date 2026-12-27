@@ -1,0 +1,23 @@
+send_sms:
+  name: Send SMS
+  description: Send an SMS to an arbitrary number through the cellular modem.
+  fields:
+    number:
+      name: Number
+      description: Destination phone number, ideally in +1XXXXXXXXXX form.
+      required: true
+      selector:
+        text:
+    message:
+      name: Message
+      description: Message text. Long messages are split into multiple SMS.
+      required: true
+      selector:
+        text:
+          multiline: true
+mark_read:
+  name: Mark messages read
+  description: Mark all stored SMS as read and reset the unread counter.
+delete_all_messages:
+  name: Delete all messages
+  description: Delete every SMS in the modem's preferred storage.
